@@ -1,0 +1,24 @@
+# Node modules (never push these)
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# Environment files (contains secrets)
+.env
+.env.local
+.env.production
+
+# Docker volumes
+postgres_data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
